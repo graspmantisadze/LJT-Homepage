@@ -36,6 +36,7 @@ My research focuses on natural language processing and machine learning, with in
 - **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**
   - Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He
   - *arXiv*, 2025. First author.
+  - GitHub code repository available.
 
 - **On the Perception Bottleneck of VLMs for Chart Understanding**
   - Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
