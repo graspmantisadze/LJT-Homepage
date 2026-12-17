@@ -4,8 +4,8 @@ title: "Junteng Liu"
 title_separator: "-"
 name: "Junteng Liu"
 description: "Junteng Liu is a first-year PhD candidate in Computer Science at the Hong Kong University of Science and Technology (HKUST), working on natural language processing and machine learning."
-url: https://graspmantisadze.github.io/LJT-Homepage
-baseurl: ""
+url: https://graspmantisadze.github.io
+baseurl: "/LJT-Homepage"
 repository: "graspmantisadze/LJT-Homepage"
 
 author:
